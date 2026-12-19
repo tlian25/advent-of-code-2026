@@ -6,7 +6,7 @@ from utils.inputs import read_input_lines
 
 def _read_input() -> list[str]:
     # Use own filename to part day number and read input
-    return read_input_lines(int(Path(__file__).name.split("_")[1].replace("py", "")))
+    return read_input_lines(int(Path(__file__).name.split("_")[1].replace(".py", "")))
 
 
 def part1() -> Any:
